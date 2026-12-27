@@ -105,3 +105,8 @@ __pycache__/
 !/.github/
 !/.github/workflows/
 !/.github/workflows/tests.yml
+!/docs/
+!/docs/previews.py
+!/docs/bank.svg
+!/docs/ledger.svg
+!/docs/review.svg

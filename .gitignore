@@ -102,3 +102,6 @@ __pycache__/
 *.json
 *.pem
 *.key
+!/.github/
+!/.github/workflows/
+!/.github/workflows/tests.yml

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="312" viewBox="0 0 960 312"
+ font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>银行流水 · PDF 解析结果 · 示例公户  /  2026 年 12 月  /  元</title>
+<rect x="0" y="0" width="960" height="62" fill="#124851"/>
+<text x="24" y="40" text-anchor="start" fill="#FFFFFF" font-size="25" font-weight="600">银行流水 · PDF 解析结果</text>
+<text x="936" y="39" text-anchor="end" fill="#C8EEE9" font-size="19" font-weight="400">示例公户  /  2026 年 12 月  /  元</text>
+<rect x="0" y="62" width="960" height="50" fill="#DDECEF"/>
+<text x="24" y="94" text-anchor="start" fill="#18354A" font-size="20" font-weight="600">日期</text>
+<text x="198" y="94" text-anchor="start" fill="#18354A" font-size="20" font-weight="600">对方户名</text>
+<text x="498" y="94" text-anchor="start" fill="#18354A" font-size="20" font-weight="600">用途</text>
+<text x="760" y="94" text-anchor="end" fill="#18354A" font-size="20" font-weight="600">收支金额</text>
+<text x="936" y="94" text-anchor="end" fill="#18354A" font-size="20" font-weight="600">余额</text>
+<rect x="0" y="112" width="960" height="50" fill="#FFFFFF"/>
+<text x="24" y="144" text-anchor="start" fill="#18354A" font-size="20" font-weight="400">2026-12-02</text>
+<text x="198" y="144" text-anchor="start" fill="#18354A" font-size="20" font-weight="400">示例青禾百货有限公司</text>
+<text x="498" y="144" text-anchor="start" fill="#18354A" font-size="20" font-weight="400">门店货款</text>
+<text x="760" y="144" text-anchor="end" fill="#18354A" font-size="20" font-weight="400">3,600.00</text>
+<text x="936" y="144" text-anchor="end" fill="#18354A" font-size="20" font-weight="400">13,600.00</text>
+<rect x="0" y="162" width="960" height="50" fill="#F2F7F9"/>
+<text x="24" y="194" text-anchor="start" fill="#18354A" font-size="20" font-weight="400">2026-12-03</text>
+<text x="198" y="194" text-anchor="start" fill="#18354A" font-size="20" font-weight="400">—</text>
+<text x="498" y="194" text-anchor="start" fill="#18354A" font-size="20" font-weight="400">手续费</text>
+<text x="760" y="194" text-anchor="end" fill="#18354A" font-size="20" font-weight="400">-2.50</text>
+<text x="936" y="194" text-anchor="end" fill="#18354A" font-size="20" font-weight="400">13,597.50</text>
+<rect x="0" y="212" width="960" height="50" fill="#FFFFFF"/>
+<text x="24" y="244" text-anchor="start" fill="#18354A" font-size="20" font-weight="400">2026-12-04</text>
+<text x="198" y="244" text-anchor="start" fill="#18354A" font-size="20" font-weight="400">示例甲文具公司</text>
+<text x="498" y="244" text-anchor="start" fill="#18354A" font-size="20" font-weight="400">货款</text>
+<text x="760" y="244" text-anchor="end" fill="#18354A" font-size="20" font-weight="400">-280.00</text>
+<text x="936" y="244" text-anchor="end" fill="#18354A" font-size="20" font-weight="400">13,317.50</text>
+<rect x="0" y="262" width="960" height="50" fill="#FFF2D6"/>
+<rect x="0" y="262" width="6" height="50" fill="#B65D08"/>
+<text x="24" y="294" text-anchor="start" fill="#713807" font-size="20" font-weight="400">2026-12-05</text>
+<text x="198" y="294" text-anchor="start" fill="#713807" font-size="20" font-weight="400">示例新门店公司</text>
+<text x="498" y="294" text-anchor="start" fill="#713807" font-size="20" font-weight="400">—</text>
+<text x="760" y="294" text-anchor="end" fill="#713807" font-size="20" font-weight="400">12,345.00</text>
+<text x="936" y="294" text-anchor="end" fill="#713807" font-size="20" font-weight="400">25,662.50</text>
+</svg>

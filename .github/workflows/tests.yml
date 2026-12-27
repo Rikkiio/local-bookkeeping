@@ -32,7 +32,7 @@ jobs:
       - name: Run synthetic monthly demo and check balances
         if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
         run: python -E -X utf8 docs/previews.py
-      - name: Show README preview changes
+      - name: Verify README previews match the demo
         run: |
           git add --intent-to-add -- docs/bank.svg docs/ledger.svg docs/review.svg
-          git diff -- docs/*.svg
+          git diff --exit-code -- docs/bank.svg docs/ledger.svg docs/review.svg
